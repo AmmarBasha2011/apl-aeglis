@@ -1,0 +1,20 @@
+{
+  "name": "aeglis",
+  "package": "aeglis",
+  "version": "1.0.0",
+  "title": "مكتبة aeglis للغة APL",
+  "description": "مكتبة aeglis للغة APL. كلمات عربية للغة APL تلف حزمة aeglis.",
+  "entry": "aeglis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aeglis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aeglis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aeglis"
+}
