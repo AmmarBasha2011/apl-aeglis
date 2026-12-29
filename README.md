@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة aeglis للغة APL
 
 مكتبة aeglis للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aeglis`.
